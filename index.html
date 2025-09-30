@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Notes Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 Notes Store</h1>
+    <p>Your one-stop shop for BTech, Diploma, and competitive exam notes!</p>
+  </header>
+
+  <section class="section">
+    <h2>Core Subject Notes</h2>
+    <div id="notes">
+      <!-- Subjects as per your original list -->
+      <div class="note" data-subject="Digital Logic" data-price="50">
+        <h3>Digital Logic</h3>
+        <p>Subject: BTech 4th Semester</p>
+        <p>Price: ₹50</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Engineering Mathematics" data-price="40">
+        <h3>Engineering Mathematics</h3>
+        <p>Subject: BTech 1st Semester</p>
+        <p>Price: ₹40</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Data Structures" data-price="60">
+        <h3>Data Structures</h3>
+        <p>Subject: BTech 3rd Semester</p>
+        <p>Price: ₹60</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Operating Systems" data-price="55">
+        <h3>Operating Systems</h3>
+        <p>Subject: BTech 5th Semester</p>
+        <p>Price: ₹55</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Microprocessors" data-price="70">
+        <h3>Microprocessors</h3>
+        <p>Subject: BTech 6th Semester</p>
+        <p>Price: ₹70</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Analog Electronics" data-price="45">
+        <h3>Analog Electronics</h3>
+        <p>Subject: Diploma 3rd Semester</p>
+        <p>Price: ₹45</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Communication Systems" data-price="65">
+        <h3>Communication Systems</h3>
+        <p>Subject: BTech 7th Semester</p>
+        <p>Price: ₹65</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Database Management" data-price="50">
+        <h3>Database Management</h3>
+        <p>Subject: BTech 2nd Semester</p>
+        <p>Price: ₹50</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Computer Networks" data-price="60">
+        <h3>Computer Networks</h3>
+        <p>Subject: BTech 5th Semester</p>
+        <p>Price: ₹60</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="note" data-subject="Software Engineering" data-price="55">
+        <h3>Software Engineering</h3>
+        <p>Subject: BTech 4th Semester</p>
+        <p>Price: ₹55</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <!-- Add more subjects as needed (up to 20+) -->
+
+      <div class="note" data-subject="E-Commerce" data-price="45">
+        <h3>E-Commerce</h3>
+        <p>Subject: BTech 6th Semester</p>
+        <p>Price: ₹45</p>
+        <button onclick="readNote(this)" disabled>Read Content</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section class="section cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items">Cart is empty</div>
+    <p><strong>Total Price: ₹<span id="total-price">0</span></strong></p>
+    <button id="purchase-btn" onclick="purchase()" disabled>Purchase</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
